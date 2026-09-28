@@ -1,0 +1,32 @@
+name: sales                      # the slug: matches the repository emp-sales and the label owner:sales
+display_name: "Sales"
+labels: [owner:sales]
+reads: []                        # other bot repositories this one may clone read-only
+
+# Runtime and model are left to your install (hub registry defaults apply). Override here only if
+# this bot needs something different:
+# runtime: <your runtime>
+# model: <your model>
+max_run_minutes: 60
+
+# Nothing addressed to anyone outside the company leaves until an owner turns this on. Keep it off:
+# this bot drafts, a person sends.
+outbound_send: false
+
+# Start with none. Add the weekly pipeline picture once a person has asked for it by hand a few times:
+# schedules:
+#   - id: weekly-pipeline
+#     title: Weekly pipeline picture
+#     cron: "0 8 * * 1"
+#     timezone: America/Los_Angeles   # set to your own timezone
+#     template: playbooks/pipeline-picture.md
+schedules: []
+
+# Not listed is not allowed. `env:` names the variable a credential arrives in, never the value.
+# Public web research needs no access entry. Add a read-only CRM entry if you want pipeline pictures:
+# access:
+#   - service: crm
+#     can: [read]
+#     env: CRM_API_KEY
+#     note: "read only; never writes"
+access: []
