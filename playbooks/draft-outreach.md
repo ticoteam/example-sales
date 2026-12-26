@@ -18,7 +18,7 @@ research it first (`research-an-account.md`); do not write from a job title alon
 
 ## Hand over
 Put on the task: the draft, the one fact and its source, and the gap list. Ask the requester to review
-it. When they want it sent, that is `hub approval request` with the exact text and recipient; you
+it. When they want it sent, that is an approval on the task (leave the exact draft and recipient on the task and @mention the owner); you
 still do not send.
 
 ## Follow-ups

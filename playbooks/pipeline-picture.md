@@ -19,5 +19,5 @@ Sections: **Moved**, **Stuck**, **New**, **Needs a decision**, **Unknown**, **So
 one you read, with the read time. Do not forecast and do not add "probability" columns nobody set.
 
 ## 4. Finish
-Attach it to the task (`hub task attach`), and finish with a two-line note: the biggest movement and the
+Attach it to the task (`tico task attach`), and finish with a two-line note: the biggest movement and the
 biggest stuck item. One task to the owner of the stuck account if a decision is needed.

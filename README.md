@@ -1,6 +1,6 @@
 # example-sales
 
-An example [Tico](https://tico.team) bot that does the reading and writing behind selling. It
+An example [Tico](https://tico.dev) bot that does the reading and writing behind selling. It
 researches the accounts a task names, drafts the outreach, and keeps a dated picture of the pipeline.
 It does not sell: it never contacts a prospect, quotes a price, or writes a number it did not read in
 a dated source. Good looks like an account note a salesperson can read in the minute before a call and
@@ -24,10 +24,10 @@ Examples use a fictional company, Acme Co (`acme.example`). Replace them.
 
 ## Add it to a Tico install
 
-1. Create `<your-org>/emp-sales` from this template (`gh repo create --template ticoteam/example-sales`).
+1. Create `<your-org>/bot-sales` from this template (`gh repo create --template ticoteam/example-sales`).
 2. Fill in `knowledge/company.md` and `knowledge/icp.md` with who really buys from you.
-3. Ask BotOps to set up a sales bot from that repository. It registers the bot and runs
-   `hub bot check sales`. The bot stays `planned` until you activate it.
+3. Ask Agent Ops to set up a sales bot from that repository. It registers the bot and runs
+   `tico bot check sales`. The bot stays `planned` until you activate it.
 4. Supply any credential named under `access:` on the machine that runs the bot.
 
 ## Customize
@@ -35,7 +35,7 @@ Examples use a fictional company, Acme Co (`acme.example`). Replace them.
 - `knowledge/icp.md`: who buys and what disqualifies an account. The single most valuable file.
 - `knowledge/objections.md`: what people push back on and what actually answered it.
 - `playbooks/`: tune the research budget, add the sources your buyers leave traces in.
-- `employee.yaml`: runtime and model (your install chooses), access, and a weekly pipeline routine
+- `bot.yaml`: runtime and model (your install chooses), declared tools, and a weekly pipeline routine
   once you find yourself asking for it by hand.
 
 ## Contributing

@@ -5,7 +5,7 @@ Triggered by a task that names one account. Budget 25 minutes. The outcome is on
 is worth knowing and what could not be found.
 
 ## 1. Read what you already have
-    hub task show <id>
+    tico task show <id>
 
 Look for an existing file for this account in `knowledge/accounts/`. If there is one, this run updates
 it. Read `knowledge/icp.md` before deciding anything is interesting.
@@ -34,7 +34,7 @@ Stop at the budget. Depth on the first two beats a thin pass over all four.
 - **## Sources**, one dated line per source.
 
 ## 5. Finish
-Commit, then `hub task update <id> --status done --note`: two lines on what you learned, the file
+Commit, then `tico task done <id> -m "..." --version N`: two lines on what you learned, the file
 path, and which sources you could not read. If the task asked for a draft, follow
 `playbooks/draft-outreach.md`.
 
